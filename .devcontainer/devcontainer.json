@@ -1,0 +1,13 @@
+{
+  "name": "SillyTavern",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:lts",
+  "postCreateCommand": "npm install",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "SillyTavern",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  }
+}
